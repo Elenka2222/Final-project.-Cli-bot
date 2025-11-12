@@ -1,0 +1,72 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytest_cache/
+htmlcov/
+
+# === Віртуальне середовище ===
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# === Файли збереження даних бота ===
+addressbook.pkl
+notes.pkl
+
+# === IDE та редактори ===
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+*.code-workspace
+
+# === ОС ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Тимчасові файли ===
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# === Логи ===
+*.log
+
+# === Якщо використовуєш pytest ===
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# === Якщо використовуєш Jupyter ===
+.ipynb_checkpoints
+
+# === Якщо є секретні дані ===
+secrets.py
+config.py
+.env

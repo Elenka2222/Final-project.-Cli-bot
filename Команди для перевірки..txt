@@ -1,0 +1,70 @@
+Команди для перевірки.
+
+# 1. Додавання контакту з усіма полями
+add John 1234567890 0987654321
+add-address John вул. Шевченка, 10, м. Київ
+add-email John john.doe@example.com
+add-birthday John 15.03.1990
+
+# 2. Перевірка валідації телефону та email
+add InvalidPhone 12345
+add InvalidEmail test@invalid
+add-email John not-an-email
+change John 1234567890 abcdefghij
+
+# 3. Редагування телефону
+change John 1234567890 1112223334
+
+# 4. Перегляд одного та всіх контактів
+phone John
+all
+
+# 5. Пошук контактів за різними критеріями
+find John
+find 1112223334
+find Шевченка
+find example.com
+find 15.03
+
+# 6. Дні народження (за замовчуванням 7 днів + кастомний період)
+birthdays
+birthdays 30
+
+# 7. Додавання нотаток
+add-note Зустріч з клієнтом завтра о 14:00
+add-note Купити молоко, хліб і яйця
+
+# 8. Пошук, редагування, видалення нотаток
+find-notes клієнт
+find-notes молоко
+edit-note 1 Нова зустріч з клієнтом у п'ятницю о 15:00
+delete-note 2
+all-notes
+
+# 9. Додавання тегів до нотаток
+add-note Підготувати звіт за квартал
+add-tag 1 робота звіт
+add-tag 1 терміново
+
+# 10. Пошук та сортування за тегами
+find-by-tag робота
+find-by-tag терміново
+
+# 11. Перевірка підказок при помилках
+ad
+chenge
+phne
+birtdays
+find-nots
+
+# 12. Видалення контакту
+delete John
+all
+
+# 13. Вихід із збереженням
+exit
+
+# Після перезапуску бота — перевірка збереження:
+all-notes
+find-by-tag робота
+birthdays
